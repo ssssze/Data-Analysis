@@ -1,7 +1,9 @@
 # Data-Analysis
 
 ## About
-This repository documents my journey of learning Data Analysis using Python. It covers essential concepts and techniques for working with real-world datasets. I have also worked on a data analysis on netflix series and tv shows.
+This repository documents my journey of learning Data Analysis using Python. The main purpose of this project is to understand how raw data can be collected, organised, cleaned, analysed and presented in a meaningful way.
+
+I have covered important Python libraries and techniques used in data analysis. I have also applied what I learned to a real-world dataset about Netflix movies and TV shows to understand the information and identify different patterns and trends. I have also worked on a data analysis on netflix series and tv shows.
 
 ## Learning Topics
 
