@@ -131,6 +131,8 @@ This shows that the number of titles added to Netflix increased significantly ov
 ## 12. Overall Findings and Conclusion
 
 The analysis of the Netflix Movies and TV Shows dataset revealed several important patterns.
+![Uploading Screenshot 2026-12-02 at 7.36.22 PM.png…]()
+
 
 First, Movies make up approximately 69.62% of the dataset, showing that they are much more common than TV Shows. Most titles were released between 2015 and 2021, with 2018 being the most represented release year.
 
